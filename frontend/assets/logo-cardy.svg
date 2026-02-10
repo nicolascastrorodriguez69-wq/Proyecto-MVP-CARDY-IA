@@ -1,0 +1,20 @@
+<svg width="120" height="80" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mariposas turquesa -->
+  <path d="M15 15 Q20 10 25 15 Q20 20 15 15 Q10 10 15 15" fill="#4DD0E1"/>
+  <path d="M95 20 Q100 15 105 20 Q100 25 95 20 Q90 15 95 20" fill="#4DD0E1"/>
+  <path d="M20 60 Q25 55 30 60 Q25 65 20 60 Q15 55 20 60" fill="#4DD0E1"/>
+  
+  <!-- Manos estilizadas -->
+  <path d="M35 25 Q45 20 55 25 Q65 30 70 40 Q65 50 55 45 Q45 40 35 35 Q30 30 35 25" stroke="#212121" stroke-width="2" fill="none"/>
+  <path d="M50 35 Q60 30 70 35 Q75 40 70 45 Q60 50 50 45 Q45 40 50 35" stroke="#212121" stroke-width="2" fill="none"/>
+  
+  <!-- Elementos decorativos fucsia -->
+  <path d="M40 30 Q50 25 60 30" stroke="#E91E63" stroke-width="3" fill="none"/>
+  <path d="M45 40 Q55 35 65 40" stroke="#E91E63" stroke-width="3" fill="none"/>
+  
+  <!-- Texto Cardy -->
+  <text x="60" y="65" font-family="serif" font-size="18" font-style="italic" fill="#E91E63" text-anchor="middle">Cardy</text>
+  
+  <!-- Texto Design of Jesús -->
+  <text x="60" y="75" font-family="sans-serif" font-size="8" fill="#212121" text-anchor="middle">DESIGN OF JESÚS</text>
+</svg>
